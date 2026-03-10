@@ -11,7 +11,7 @@ require (
 	github.com/lni/goutils v1.3.1-0.20210517080819-7f56813dc438
 	github.com/lni/vfs v0.2.1-0.20220616104132-8852fd867376
 	github.com/stretchr/testify v1.10.0
-	github.com/zuoyebang/bitaloslog v0.0.0-20260310084818-9f07b5ebb93d
+	github.com/zuoyebang/bitaloslog v1.0.0
 	golang.org/x/sys v0.25.0
 )
 

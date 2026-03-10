@@ -293,8 +293,8 @@ github.com/yudai/golcs v0.0.0-20170316035057-ecda9a501e82/go.mod h1:lgjkn3NuSvDf
 github.com/yudai/pp v2.0.1+incompatible/go.mod h1:PuxR/8QJ7cyCkFp/aUDS+JY727OFEZkTdatxwunjIkc=
 github.com/yuin/goldmark v1.1.27/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
 github.com/yuin/goldmark v1.2.1/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
-github.com/zuoyebang/bitaloslog v0.0.0-20260310084818-9f07b5ebb93d h1:acLdlkWypOQLlZDE79nnYxGxpjnTWEy244Wo3pNFp6o=
-github.com/zuoyebang/bitaloslog v0.0.0-20260310084818-9f07b5ebb93d/go.mod h1:IVxT1Z4eUqMjStLPY5wdiRMoFgS8xB9/wl3ekdLm/RQ=
+github.com/zuoyebang/bitaloslog v1.0.0 h1:qPLU3oDEi8rpoCHk2ySLM5p4yqIFLkwvWl6PjRQ0Dco=
+github.com/zuoyebang/bitaloslog v1.0.0/go.mod h1:IVxT1Z4eUqMjStLPY5wdiRMoFgS8xB9/wl3ekdLm/RQ=
 golang.org/x/crypto v0.0.0-20180904163835-0709b304e793/go.mod h1:6SG95UA2DQfeDnfUPMdvaQW0Q7yPrPDi9nlGo2tz2b4=
 golang.org/x/crypto v0.0.0-20181203042331-505ab145d0a9/go.mod h1:6SG95UA2DQfeDnfUPMdvaQW0Q7yPrPDi9nlGo2tz2b4=
 golang.org/x/crypto v0.0.0-20190308221718-c2843e01d9a2/go.mod h1:djNgcEr1/C05ACkg1iLfiJU5Ep61QUkGW8qpdssI0+w=
